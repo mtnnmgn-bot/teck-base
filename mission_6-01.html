@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>mission6-01</title>
+<style>
+  body{background-color:rgb(204, 236, 236)}
+  button{
+    font-size:1.2em; /*テキストを大きく*/
+    color:rgb(96, 92, 92);/*文字の色*/
+    padding:15px 30px;/*ボタンの余白*/
+    margin:5px;/*ボタン間の余白*/
+    border-radius:8px;/*角丸*/
+    cursor:pointer;/*マウスオーバー字にポインター*/
+  }
+  #healingImage {
+      max-width: 300px;
+      height: auto;
+      margin-top: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    #quote {
+      font-style: italic;
+      margin-top: 15px;
+      font-size: 1.2em;
+      color: #0e0b0b;
+    }
+  </style>
+</head>
+<body>
+   <h1>✨今日も頑張ったあなたに✨</h1>
+  <p>今の気分を教えてください😊</p>
+  <button style="background-color:rgb(248, 248, 142)" onclick="handleEmotion('楽しみ')">楽しみ</button>
+  <button style="background-color:rgb(148, 148, 253)"onclick="handleEmotion('嫌気')">嫌気</button>
+  <button style="background-color:rgb(142, 226, 142)"onclick="handleEmotion('悲しみ')">悲しみ</button>
+  <button style="background-color:rgb(234, 93, 93)"onclick="handleEmotion('怒り')">怒り</button>
+  <button style="background-color:rgb(242, 122, 242)"onclick="handleEmotion('恐れ')">恐れ</button>
+
+  <h2 id="message"></h2>
+
+  <h2>💭ポジティブ名言</h2>
+  <div id="quote"></div>
+
+  <h2>🐾今日の癒しアニマル➔</h2>
+  <img id="healingImage" src="" alt="" style="display:none;">
+
+  <h2>あなたにピッタリな音楽</h2>
+  <div id="mediaContainer" style="display:flex; align-items:flex-start;">
+    <img id="healingImage" src="" alt="" style="max-width:300px; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.2); display:none;">
+    <div id="results" style="margin-left: 20px;"></div>
+  </div>
+
+  <script src="secret.js"></script>
+  <script src="mission6-01.js"></script>
+</body>
+</html>
